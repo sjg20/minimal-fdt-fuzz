@@ -1,0 +1,5 @@
+*.o
+*.sw*
+fuzz_mfdt
+/findings/
+/cov/
