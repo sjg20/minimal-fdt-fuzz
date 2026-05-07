@@ -1,5 +1,7 @@
 *.o
 *.sw*
 fuzz_mfdt
-/findings/
+fuzz_mfdt_nocb
+fuzz_mfdt_abort
+/findings*/
 /cov/
