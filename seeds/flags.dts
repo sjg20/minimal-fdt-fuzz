@@ -1,0 +1,7 @@
+/dts-v1/;
+/ {
+	flag-a;
+	flag-b;
+	flag-c;
+	zero-len = "";
+};

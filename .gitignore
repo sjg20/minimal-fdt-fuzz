@@ -5,3 +5,4 @@ fuzz_mfdt_nocb
 fuzz_mfdt_abort
 /findings*/
 /cov/
+/seeds/dtb/

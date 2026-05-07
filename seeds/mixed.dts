@@ -1,0 +1,10 @@
+/dts-v1/;
+/ {
+	compatible = "vendor,model", "vendor,family";
+	model = "Fuzz Board";
+	reg = <0x80000000 0x10000000>;
+	clock-frequency = <0x5f5e100>;
+	addr64 = /bits/ 64 <0xdeadbeefcafebabe>;
+	bytes = [00 11 22 33 44 55 66 77];
+	bool-prop;
+};
